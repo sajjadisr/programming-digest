@@ -165,6 +165,7 @@
   "https://kubernetes.io/blog/2026/10/27/announcing-workload-conformance-wg/",
   "https://kubernetes.io/blog/2026/11/16/ipvs-removal/",
   "https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/",
+  "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
   "https://v8.dev/blog/sandbox",
   "https://vercel.com/blog/a-sandbox-without-a-network-boundary-is-only-half-a-sandbox",
   "https://vercel.com/blog/agent-evals",

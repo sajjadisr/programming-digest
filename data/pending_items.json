@@ -59,6 +59,18 @@
     "title_fa": "انتشار Next.js v15.5.28",
     "url": "https://github.com/vercel/next.js/releases/tag/v15.5.28"
   },
+  "0401b870b873a31e": {
+    "select_reason": "Deep technical post on using Linux PSI for Kubernetes resource contention diagnosis, broadly useful for infrastructure engineers.",
+    "source": "kubernetes_blog",
+    "tags": [
+      "infra_cloud",
+      "dev_tooling_build_systems"
+    ],
+    "taxonomy_guess": "infra_cloud",
+    "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
+    "title_fa": "تشخیص گلوگاه پردازنده در کوبرنتیز با قابلیت PSI لینوکس",
+    "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/"
+  },
   "0425a0933ce67923": {
     "select_reason": "Tailwind 4.3.4 adds Turbopack loader, broad impact",
     "source": "releases:tailwindlabs/tailwindcss",
