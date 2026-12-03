@@ -1032,6 +1032,17 @@
     "title_fa": "نسخهٔ v16.5.0-canary.9 از Next.js منتشر شد",
     "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.9"
   },
+  "77bcee632b08a10e": {
+    "select_reason": "Enables running AI models on Vercel MCP, broader dev relevance",
+    "source": "vercel_blog",
+    "tags": [
+      "ai_coding_tools"
+    ],
+    "taxonomy_guess": "ai_coding_tools",
+    "title": "Vercel MCP can now run AI Gateway models",
+    "title_fa": "پلتفرم Vercel MCP حالا می‌تونه دروازه‌های هوش مصنوعی رو اجرا کنه",
+    "url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models"
+  },
   "7968226ff07d62d7": {
     "select_reason": "Major version release of a durable execution SDK for async JavaScript workflows.",
     "source": "vercel_blog",
