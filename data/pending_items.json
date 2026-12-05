@@ -218,6 +218,18 @@
     "title_fa": "سرعت Vercel Flags SDK تا ۷ برابر افزایش یافت",
     "url": "https://vercel.com/changelog/vercel-flags-starts-7x-faster-and-no-longer-extends-function-duration"
   },
+  "14bc7babfe26472c": {
+    "select_reason": "Next.js 16.5.0 stable release is a major web framework update with broad relevance.",
+    "source": "releases:vercel/next.js",
+    "tags": [
+      "frontend_frameworks",
+      "open_source_releases"
+    ],
+    "taxonomy_guess": "languages_runtimes",
+    "title": "v16.5.0",
+    "title_fa": "به‌روزرسانی‌های جدید فریم‌ورک Next.js و ارتقای React",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0"
+  },
   "16a148424ca89d2f": {
     "tags": [
       "dev_tooling_build_systems",
@@ -1191,6 +1203,18 @@
     "title_fa": "تنظیم یکپارچه agentهای برنامه‌نویسی با Vercel AI Gateway",
     "url": "https://vercel.com/changelog/set-up-coding-agents-in-one-command-with-ai-gateway"
   },
+  "87772dff8a317763": {
+    "select_reason": "Critical Django security patch affecting multiple supported versions.",
+    "source": "django_blog",
+    "tags": [
+      "security",
+      "open_source_releases"
+    ],
+    "taxonomy_guess": "languages_runtimes",
+    "title": "Django security releases issued: 6.1.4, 6.0.11, and 5.2.20",
+    "title_fa": "انتشار آپدیت‌های امنیتی جدید برای Django",
+    "url": "https://www.djangoproject.com/weblog/2026/dec/02/security-releases/"
+  },
   "8a7cf4293a318830": {
     "select_reason": "Major framework release for React 19.3.0 with new APIs and features.",
     "source": "releases:facebook/react",
@@ -1703,6 +1727,18 @@
     "title_fa": "افزایش سه‌برابری ظرفیت نودهای کوبرنتیز با قابلیت Swap",
     "url": "https://kubernetes.io/blog/2026/10/05/scaling-kubernetes-workloads-with-node-swap/"
   },
+  "d05e2128dfb50d5c": {
+    "select_reason": "Minor release for widely used AI SDK containing production agent primitives.",
+    "source": "vercel_blog",
+    "tags": [
+      "ai_coding_tools",
+      "dev_tooling_build_systems"
+    ],
+    "taxonomy_guess": "ai_coding_tools",
+    "title": "AI SDK 7.1",
+    "title_fa": "انتشار AI SDK 7.1 با ابزارهای مدیریت و پایداری ایجنت‌ها",
+    "url": "https://vercel.com/blog/ai-sdk-7-1"
+  },
   "d0ecc4214e6c76de": {
     "select_reason": "Vercel Ship recap covers broader AI agents trend",
     "source": "vercel_blog",
@@ -1794,6 +1830,18 @@
     "title": "2026-09-22, Version 26.10.0 (Current), @aduh95",
     "title_fa": "انتشار به‌روزرسانی Node.js با قابلیت‌های جدید ماژول‌های داخلی",
     "url": "https://github.com/nodejs/node/releases/tag/v26.10.0"
+  },
+  "da7f4dd2ebba772e": {
+    "select_reason": "Svelte 5 minor feature release relevant to web frontend developers.",
+    "source": "releases:sveltejs/svelte",
+    "tags": [
+      "frontend_frameworks",
+      "open_source_releases"
+    ],
+    "taxonomy_guess": "frontend_frameworks",
+    "title": "svelte@5.60.0",
+    "title_fa": "انتشار Svelte 5.60.0 با بهبود عملکرد و رفع باگ",
+    "url": "https://github.com/sveltejs/svelte/releases/tag/svelte%405.60.0"
   },
   "dcb1e0eadb1f512f": {
     "select_reason": "Rust maintainer announcement is community‑relevant",
