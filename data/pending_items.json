@@ -153,6 +153,18 @@
     "title_fa": "معرفی زیرساخت پردازشی Fluid در Vercel",
     "url": "https://vercel.com/blog/fluid-compute-takes-any-shape"
   },
+  "0f341b9a40a31001": {
+    "select_reason": "Node.js LTS release, broadly relevant to developers",
+    "source": "releases:nodejs/node",
+    "tags": [
+      "languages_runtimes",
+      "open_source_releases"
+    ],
+    "taxonomy_guess": "languages_runtimes",
+    "title": "2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95",
+    "title_fa": "انتشار Node.js v26.14.0: اضافه شدن تابع mkstemp و پرچم جدید برای ماژول‌ها",
+    "url": "https://github.com/nodejs/node/releases/tag/v26.14.0"
+  },
   "0f7ff2340c4ff030": {
     "tags": [
       "languages_runtimes"
@@ -941,6 +953,18 @@
     "title_fa": "معرفی KYAML: فرمت صریح‌تر برای کانفیگ‌های کوبرنتیس",
     "url": "https://kubernetes.io/blog/2026/08/11/how-to-pretty-print-kubernetes-yaml-as-kyaml/"
   },
+  "6d165b03f458f87a": {
+    "select_reason": "Node.js LTS release, broadly relevant to developers",
+    "source": "releases:nodejs/node",
+    "tags": [
+      "open_source_releases",
+      "languages_runtimes"
+    ],
+    "taxonomy_guess": "languages_runtimes",
+    "title": "2026-11-30, Version 24.23.0 'Krypton' (LTS), @aduh95",
+    "title_fa": "انتشار Node.js v24.23.0 LTS",
+    "url": "https://github.com/nodejs/node/releases/tag/v24.23.0"
+  },
   "6d9f931d3f4a007e": {
     "tags": [
       "ai_coding_tools",
@@ -1411,6 +1435,18 @@
     "title": "2026-08-26, Version 26.8.0 (Current), @aduh95",
     "title_fa": "انتشار Node.js 26.8.0 با قابلیت‌های جدید در ماژول‌های داخلی",
     "url": "https://github.com/nodejs/node/releases/tag/v26.8.0"
+  },
+  "a56779e076a6c40a": {
+    "select_reason": "Post‑quantum crypto discussion has broad security relevance",
+    "source": "vercel_blog",
+    "tags": [
+      "infra_cloud",
+      "security"
+    ],
+    "taxonomy_guess": "languages_runtimes",
+    "title": "Vercel’s response to the NSA guidance on post-quantum cryptography",
+    "title_fa": "آمادگی Vercel در برابر الگوریتم‌های کوانتومی و توصیه سازمان امنیت ملی آمریکا (NSA)",
+    "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography"
   },
   "a5ffcf8d373c7351": {
     "select_reason": "Kubernetes cgroup v2 shift has broad relevance",
