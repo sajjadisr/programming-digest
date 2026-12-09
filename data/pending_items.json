@@ -141,6 +141,18 @@
     "title_fa": "معرفی Vercel Board",
     "url": "https://vercel.com/blog/introducing-vercel-board"
   },
+  "0b39f61a8fbb2848": {
+    "select_reason": "k8s batch workload tooling",
+    "source": "kubernetes_blog",
+    "tags": [
+      "infra_cloud",
+      "open_source_releases"
+    ],
+    "taxonomy_guess": "open_source_releases",
+    "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
+    "title_fa": "هماهنگی Kueue و Karpenter برای مدیریت بهتر منابع در کوبرنتیز",
+    "url": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/"
+  },
   "0ec1e2d4630e6aaf": {
     "select_reason": "Vercel's Fluid Compute architecture shift is broadly relevant to cloud infrastructure and serverless execution models.",
     "source": "vercel_blog",
@@ -641,6 +653,18 @@
     "title": "2026-09-16, Version 26.9.0 (Current), @aduh95",
     "title_fa": "انتشار Node.js 26.9.0 با ماژول جدید بنچمارک و فعال‌سازی پیش‌فرض FFI",
     "url": "https://github.com/nodejs/node/releases/tag/v26.9.0"
+  },
+  "45a57fb55ed44707": {
+    "select_reason": "broad AI production insights",
+    "source": "vercel_blog",
+    "tags": [
+      "ai_coding_tools",
+      "infra_cloud"
+    ],
+    "taxonomy_guess": "ai_coding_tools",
+    "title": "The State of Production AI in 2026",
+    "title_fa": "گزارش ورسل از وضعیت هوش مصنوعی: غلبه مدل‌های متن‌باز و رشد ایجنت‌ها",
+    "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026"
   },
   "4622528705e7449b": {
     "select_reason": "Kubernetes job troubleshooting, broadly useful",
@@ -1981,6 +2005,17 @@
     "title": "Skip sending request bodies to Routing Middleware",
     "title_fa": "قابلیت غیرفعال‌کردن ارسال بدنه درخواست به میدل‌ویر Vercel",
     "url": "https://vercel.com/changelog/skip-sending-request-bodies-to-routing-middleware"
+  },
+  "e3f13fb6528d7ffd": {
+    "select_reason": "Vercel Toolbar custom commands",
+    "source": "vercel_blog",
+    "tags": [
+      "dev_tooling_build_systems"
+    ],
+    "taxonomy_guess": "frontend_frameworks",
+    "title": "Vercel Toolbar now supports custom commands",
+    "title_fa": "نوار ابزار Vercel حالا از دستورات سفارشی پشتیبانی می‌کنه",
+    "url": "https://vercel.com/changelog/vercel-toolbar-now-supports-custom-commands"
   },
   "e5c2b39f0ca26858": {
     "select_reason": "Django security updates affect many projects",
