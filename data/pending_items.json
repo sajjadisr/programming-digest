@@ -678,6 +678,18 @@
     "title_fa": "عیب‌یابی آسان‌تر Jobها در کوبرنتیز با افزونه جدید Headlamp",
     "url": "https://kubernetes.io/blog/2026/10/14/tracing-kueue-admission-with-headlamp/"
   },
+  "472454de2cb6121f": {
+    "select_reason": "CDN cache bypass rules benefit many web developers",
+    "source": "vercel_blog",
+    "tags": [
+      "infra_cloud",
+      "frontend_frameworks"
+    ],
+    "taxonomy_guess": "frontend_frameworks",
+    "title": "Vercel CDN adds cache bypass rules for frameworks",
+    "title_fa": "پشتیبانی CDN ورسل از قوانین بای‌پس هوشمند کش",
+    "url": "https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks"
+  },
   "47f3c5c447658546": {
     "select_reason": "new AI models added to Vercel AI Gateway",
     "source": "vercel_blog",
