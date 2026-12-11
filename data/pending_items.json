@@ -1602,6 +1602,18 @@
     "title_fa": "برنامه‌های جدید SIG Apps برای مدیریت بهینه‌تر هوش مصنوعی در کوبرنتیز",
     "url": "https://kubernetes.io/blog/2026/09/22/sig-apps-spotlight/"
   },
+  "ad9f77170878c86d": {
+    "select_reason": "New Python SDK for Vercel Passport, useful for devs",
+    "source": "vercel_blog",
+    "tags": [
+      "infra_cloud",
+      "languages_runtimes"
+    ],
+    "taxonomy_guess": "languages_runtimes",
+    "title": "Vercel Passport Python SDK is now available",
+    "title_fa": "انتشار SDK پایتون برای Vercel Passport",
+    "url": "https://vercel.com/changelog/vercel-passport-python"
+  },
   "b02e0d938fb73605": {
     "select_reason": "Major Angular release of interest to many developers",
     "source": "releases:angular/angular",
@@ -1774,6 +1786,18 @@
     "title": "Death to long-lived static credentials",
     "title_fa": "پایان کلیدهای ثابت و طولانی‌مدت در Vercel",
     "url": "https://vercel.com/blog/death-to-long-lived-static-credentials"
+  },
+  "c4a9eb42b1afa60c": {
+    "select_reason": "Workflow SDK adds durable rate limits, substantive feature",
+    "source": "vercel_blog",
+    "tags": [
+      "infra_cloud",
+      "dev_tooling_build_systems"
+    ],
+    "taxonomy_guess": "languages_runtimes",
+    "title": "Workflow SDK adds durable rate limits",
+    "title_fa": "افزودن قابلیت کنترل نرخ درخواست‌ها به Workflow SDK",
+    "url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits"
   },
   "c99e237d5d0c56f7": {
     "select_reason": "Node.js 27 alpha introduces new V8, notable for devs",
