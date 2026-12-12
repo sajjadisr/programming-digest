@@ -1764,6 +1764,18 @@
     "title_fa": "انتشار نسخه جدید Node.js v24.22.0 (LTS)",
     "url": "https://github.com/nodejs/node/releases/tag/v24.22.0"
   },
+  "c2fcaa43defb31c7": {
+    "select_reason": "Security patch release across multiple Node.js LTS tracks.",
+    "source": "releases:nodejs/node",
+    "tags": [
+      "languages_runtimes",
+      "security"
+    ],
+    "taxonomy_guess": "languages_runtimes",
+    "title": "2026-12-09, Version 26.15.0 'Lithium' (LTS), @aduh95",
+    "title_fa": "انتشار به‌روزرسانی امنیتی Node.js 26.15.0",
+    "url": "https://github.com/nodejs/node/releases/tag/v26.15.0"
+  },
   "c44ffca2a20287d1": {
     "select_reason": "Broad overview of agent skill ecosystem, relevant to many devs",
     "source": "vercel_blog",
