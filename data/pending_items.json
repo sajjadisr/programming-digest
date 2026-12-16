@@ -357,6 +357,18 @@
     "title_fa": "کوبرنتیز ۱.۳۷: شناسایی آسان‌تر دیسک‌های بدون استفاده",
     "url": "https://kubernetes.io/blog/2026/09/21/kubernetes-v1-37-pvc-last-used-time/"
   },
+  "25de6729ade7132f": {
+    "select_reason": "new concurrency controls in SDK",
+    "source": "vercel_blog",
+    "tags": [
+      "dev_tooling_build_systems",
+      "infra_cloud"
+    ],
+    "taxonomy_guess": "open_source_releases",
+    "title": "Workflow SDK adds concurrency controls",
+    "title_fa": "افزوده شدن کنترل همزمانی به Workflow SDK ورسل",
+    "url": "https://vercel.com/changelog/workflow-sdk-adds-concurrency-controls"
+  },
   "2714864cec71b29a": {
     "select_reason": "Rogo case study of rapid AI‑generated code deployment",
     "source": "vercel_blog",
@@ -1460,6 +1472,17 @@
     "title_fa": "ساده‌سازی سیستم کش در Vercel",
     "url": "https://vercel.com/blog/simplifying-runtime-caching-on-vercel"
   },
+  "a4036b8b2304a0be": {
+    "select_reason": "security fix release",
+    "source": "releases:vercel/next.js",
+    "tags": [
+      "frontend_frameworks"
+    ],
+    "taxonomy_guess": "languages_runtimes",
+    "title": "v16.5.2",
+    "title_fa": "عدم وجود اطلاعات",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.5.2"
+  },
   "a44af420774e4554": {
     "select_reason": "Vercel Security Review launch",
     "source": "vercel_blog",
@@ -2205,6 +2228,18 @@
     "title": "How Delphi ships 100 times a day with its Python backend on Vercel",
     "title_fa": "انتقال بک‌اند پایتون Delphi به Vercel و دیپلوی ۱۰۰ بار در روز",
     "url": "https://vercel.com/blog/how-delphi-ships-100-times-a-day-with-its-python-backend-on-vercel"
+  },
+  "fa0197286a2a6a37": {
+    "select_reason": "insight into Vercel Flags scaling",
+    "source": "vercel_blog",
+    "tags": [
+      "infra_cloud",
+      "dev_tooling_build_systems"
+    ],
+    "taxonomy_guess": "open_source_releases",
+    "title": "How we make Vercel Flags fast",
+    "title_fa": "جزئیات فنی معماری Vercel Flags برای ارزیابی سریع feature flagها",
+    "url": "https://vercel.com/blog/how-we-make-vercel-flags-fast"
   },
   "fa338529a0424327": {
     "tags": [
