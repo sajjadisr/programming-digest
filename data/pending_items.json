@@ -2110,6 +2110,18 @@
     "title_fa": "خروج V8 Sandbox از فاز آزمایشی و ورود به برنامه باگ‌بونتی کروم",
     "url": "https://v8.dev/blog/sandbox"
   },
+  "e7e5a4147a742c55": {
+    "select_reason": "Deep technical write-up on kernel patching for performance optimization with broader interest to system engineering.",
+    "source": "vercel_blog",
+    "tags": [
+      "infra_cloud",
+      "open_source_releases"
+    ],
+    "taxonomy_guess": "languages_runtimes",
+    "title": "Patching the Linux kernel for 99% faster build cache initialization",
+    "title_fa": "کاهش زمان Mount در Vercel با پچ کرنل لینوکس",
+    "url": "https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization"
+  },
   "eb063b6ffd1f4177": {
     "select_reason": "Adds native subscription auth to AI SDK, useful for many developers",
     "source": "vercel_blog",
