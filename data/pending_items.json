@@ -35,6 +35,18 @@
     "title_fa": "پشتیبانی Vercel از دارایی‌های بیشتر در دیپلوی آنی سایت‌های استاتیک",
     "url": "https://vercel.com/changelog/single-second-static-deployments-now-support-more-assets"
   },
+  "01f05b5c69055d9e": {
+    "select_reason": "Detailed technical breakdown of Kubernetes v1.38 Workload-Aware Scheduling reaching Beta for distributed/AI workloads.",
+    "source": "kubernetes_blog",
+    "tags": [
+      "infra_cloud",
+      "open_source_releases"
+    ],
+    "taxonomy_guess": "languages_runtimes",
+    "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
+    "title_fa": "قابلیت‌های Workload‑Aware Scheduling در کوبرنتیز 1.38 به حالت آزمایشی رسیده",
+    "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/"
+  },
   "022e3b878893feb1": {
     "select_reason": "Notable organizational announcement for the Rust language ecosystem regarding dedicated maintainer funding.",
     "source": "rust_blog",
@@ -1833,6 +1845,18 @@
     "title": "Workflow SDK adds durable rate limits",
     "title_fa": "افزودن قابلیت کنترل نرخ درخواست‌ها به Workflow SDK",
     "url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits"
+  },
+  "c706dfed28deda2d": {
+    "select_reason": "Proposal and technical architecture writeup for WebMCP as a web standard for agent interactions.",
+    "source": "vercel_blog",
+    "tags": [
+      "ai_coding_tools",
+      "dev_tooling_build_systems"
+    ],
+    "taxonomy_guess": "frontend_frameworks",
+    "title": "Making the web agent-native with WebMCP",
+    "title_fa": "معرفی WebMCP: پیشنهاد جدید گوگل و مایکروسافت برای ارتباط هوش مصنوعی با وب",
+    "url": "https://vercel.com/blog/making-the-web-agent-native-with-webmcp"
   },
   "c99e237d5d0c56f7": {
     "select_reason": "Node.js 27 alpha introduces new V8, notable for devs",
