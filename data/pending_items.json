@@ -1198,6 +1198,18 @@
     "title_fa": "انتشار Next.js v16.5.0-canary.19",
     "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.19"
   },
+  "7e435f167e720cf5": {
+    "select_reason": "Major version release of a foundational developer infrastructure project (Kubernetes v1.38).",
+    "source": "kubernetes_blog",
+    "tags": [
+      "infra_cloud",
+      "open_source_releases"
+    ],
+    "taxonomy_guess": "open_source_releases",
+    "title": "Kubernetes v1.38: The Lotus of the Heart",
+    "title_fa": "انتشار کوبرنتیز ۱.۳۸ با قابلیت تغییر زنده منابع",
+    "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/"
+  },
   "7ea5a5330e0a5a55": {
     "select_reason": "Official Node.js release (v24.21.0 LTS) carries broad relevance for the general developer ecosystem.",
     "source": "releases:nodejs/node",
@@ -1378,6 +1390,17 @@
     "title": "Workflow SDK now writes over WebSockets on Vercel",
     "title_fa": "کاهش هزینه‌ها در Vercel Workflows با پشتیبانی از WebSocket",
     "url": "https://vercel.com/changelog/workflow-writes-now-use-websockets-on-vercel"
+  },
+  "94e02f66248cc0f7": {
+    "select_reason": "Contains high-severity security fixes for Next.js, relevant to a broad developer base.",
+    "source": "releases:vercel/next.js",
+    "tags": [
+      "languages_runtimes"
+    ],
+    "taxonomy_guess": "languages_runtimes",
+    "title": "v15.5.31",
+    "title_fa": "Next.js v15.5.31 منتشر شد",
+    "url": "https://github.com/vercel/next.js/releases/tag/v15.5.31"
   },
   "95d2b43c68d42ce0": {
     "select_reason": "TypeScript VSCode release bundles new TS version",
