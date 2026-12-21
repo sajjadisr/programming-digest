@@ -955,6 +955,17 @@
     "title_fa": "Speed Insights حالا ناوبری‌های نرم رو هم اندازه می‌گیره",
     "url": "https://vercel.com/changelog/speed-insights-now-measures-soft-navigations"
   },
+  "64072d11ffa76265": {
+    "select_reason": "Django Code of Conduct report is of interest to the wider open‑source community",
+    "source": "django_blog",
+    "tags": [
+      "open_source_releases"
+    ],
+    "taxonomy_guess": "languages_runtimes",
+    "title": "2026 Code of Conduct Transparency Report",
+    "title_fa": "گزارش شفافیت Code of Conduct ۲۰۲۶ دی‌جانگو",
+    "url": "https://www.djangoproject.com/weblog/2026/dec/21/2026-coc-transparency-report/"
+  },
   "652fa99c90081f08": {
     "select_reason": "Major Next.js canary release",
     "source": "releases:vercel/next.js",
@@ -1566,6 +1577,17 @@
     "title_fa": "توقف پشتیبانی از cgroup v1 در کوبرنتیز",
     "url": "https://kubernetes.io/blog/2026/10/06/kubernetes-cgroups-v2-shift/"
   },
+  "a63eb488f05e4a17": {
+    "select_reason": "Spring Boot 4.2.1 includes breaking change affecting many Java developers",
+    "source": "releases:spring-projects/spring-boot",
+    "tags": [
+      "languages_runtimes"
+    ],
+    "taxonomy_guess": "open_source_releases",
+    "title": "v4.2.1",
+    "title_fa": "Spring Boot 4.2.1 منتشر شد",
+    "url": "https://github.com/spring-projects/spring-boot/releases/tag/v4.2.1"
+  },
   "a81a83fd0580607b": {
     "select_reason": "Create-vite update adds devtools option",
     "source": "releases:vitejs/vite",
@@ -2044,6 +2066,17 @@
     "title": "Announcing a Maintainer in Residence: Scott Schafer for the Cargo team",
     "title_fa": "معرفی Scott Schafer به‌عنوان نگهداری‌دار مقیم برای تیم Cargo",
     "url": "https://blog.rust-lang.org/2026/09/22/announcing-a-maintainer-in-residence-scott-schafer-for-the-cargo-team/"
+  },
+  "dd4d5dbbd294ccd2": {
+    "select_reason": "Major Next.js canary release relevant to many web developers",
+    "source": "releases:vercel/next.js",
+    "tags": [
+      "frontend_frameworks"
+    ],
+    "taxonomy_guess": "languages_runtimes",
+    "title": "v16.6.0-canary.27",
+    "title_fa": "نسخه‌ی v16.6.0‑canary.27 Next.js",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.27"
   },
   "ddedb9025e1c631d": {
     "tags": [
