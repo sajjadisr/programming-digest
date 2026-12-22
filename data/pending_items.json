@@ -369,6 +369,18 @@
     "title_fa": "کوبرنتیز ۱.۳۷: شناسایی آسان‌تر دیسک‌های بدون استفاده",
     "url": "https://kubernetes.io/blog/2026/09/21/kubernetes-v1-37-pvc-last-used-time/"
   },
+  "210c873994273a4f": {
+    "select_reason": "Spring Boot 4.1.4 includes important defaults change",
+    "source": "releases:spring-projects/spring-boot",
+    "tags": [
+      "dev_tooling_build_systems",
+      "open_source_releases"
+    ],
+    "taxonomy_guess": "open_source_releases",
+    "title": "v4.1.4",
+    "title_fa": "انتشار Spring Boot 4.1.4 همراه با تغییر در تنظیمات gRPC",
+    "url": "https://github.com/spring-projects/spring-boot/releases/tag/v4.1.4"
+  },
   "25de6729ade7132f": {
     "select_reason": "new concurrency controls in SDK",
     "source": "vercel_blog",
@@ -1048,6 +1060,18 @@
     "title_fa": "انتشار Node.js v24.23.0 LTS",
     "url": "https://github.com/nodejs/node/releases/tag/v24.23.0"
   },
+  "6d9927df02c46a23": {
+    "select_reason": "Next.js 16.5.3 stable release with performance improvements",
+    "source": "releases:vercel/next.js",
+    "tags": [
+      "frontend_frameworks",
+      "dev_tooling_build_systems"
+    ],
+    "taxonomy_guess": "open_source_releases",
+    "title": "v16.5.3",
+    "title_fa": "انتشار Next.js 16.5.3",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.5.3"
+  },
   "6d9f931d3f4a007e": {
     "tags": [
       "ai_coding_tools",
@@ -1150,6 +1174,18 @@
     "title": "v16.5.0-canary.9",
     "title_fa": "نسخهٔ v16.5.0-canary.9 از Next.js منتشر شد",
     "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.9"
+  },
+  "76dd5b47c49e2c38": {
+    "select_reason": "TypeScript VSCode build bundles are widely used",
+    "source": "releases:microsoft/TypeScript",
+    "tags": [
+      "dev_tooling_build_systems",
+      "languages_runtimes"
+    ],
+    "taxonomy_guess": "languages_runtimes",
+    "title": "vscode-typescript/v1.1.0",
+    "title_fa": "انتشار نسخه ۱.۱.۰ افزونه VS Code برای TypeScript",
+    "url": "https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript%2Fv1.1.0"
   },
   "77bcee632b08a10e": {
     "select_reason": "Enables running AI models on Vercel MCP, broader dev relevance",
@@ -1621,6 +1657,17 @@
     "title": "Turborepo and Vercel Remote Cache now support OpenID Connect (OIDC)",
     "title_fa": "پشتیبانی از OIDC در Turborepo و Vercel Remote Cache",
     "url": "https://vercel.com/changelog/turborepo-and-remote-cache-now-support-openid-connect-oidc"
+  },
+  "a9854fca037869a6": {
+    "select_reason": "Broad relevance of OIDC cloud access for CI tasks",
+    "source": "vercel_blog",
+    "tags": [
+      "infra_cloud"
+    ],
+    "taxonomy_guess": "infra_cloud",
+    "title": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC",
+    "title_fa": "کارهای CI در Vercel الآن می‌تونن با OIDC به AWS، Google Cloud و Azure دسترسی پیدا کنند",
+    "url": "https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc"
   },
   "aa32a645cfc0437e": {
     "select_reason": "Spring Boot milestone releases are broadly relevant to Java developers",
@@ -2179,6 +2226,17 @@
     "title": "Django security releases issued: 6.1.2, 6.0.9, and 5.2.18",
     "title_fa": "انتشار نسخه‌های امنیتی Django 6.1.2، 6.0.9 و 5.2.18",
     "url": "https://www.djangoproject.com/weblog/2026/oct/06/security-releases/"
+  },
+  "e65ad4210365d38b": {
+    "select_reason": "Next.js canary introduces Turbopack worker fork server",
+    "source": "releases:vercel/next.js",
+    "tags": [
+      "dev_tooling_build_systems"
+    ],
+    "taxonomy_guess": "frontend_frameworks",
+    "title": "v16.6.0-canary.30",
+    "title_fa": "انتشار نسخه جدید canary از Next.js",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.30"
   },
   "e6f670ec6fc21692": {
     "tags": [
