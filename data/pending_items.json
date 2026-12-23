@@ -678,6 +678,18 @@
     "title_fa": "انتشار نسخه ۱.۰ فریم‌ورک Vinext برای دیپلوی Next.js",
     "url": "https://blog.cloudflare.com/vinext-nextjs-on-vite/"
   },
+  "40de347a1f183841": {
+    "select_reason": "Workflow SDK unlimited events adds significant flexibility",
+    "source": "vercel_blog",
+    "tags": [
+      "infra_cloud",
+      "dev_tooling_build_systems"
+    ],
+    "taxonomy_guess": "languages_runtimes",
+    "title": "Workflow SDK now supports unlimited events per run",
+    "title_fa": "پشتیبانی Vercel Workflow از رویدادهای نامحدود به لطف QuickJS",
+    "url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run"
+  },
   "4111c9167920eca6": {
     "select_reason": "Node.js core release with semver-minor and notable changes.",
     "source": "releases:nodejs/node",
@@ -1335,6 +1347,18 @@
     "title": "2026-08-05, Version 26.7.0 (Current), @aduh95",
     "title_fa": "انتشار تغییرات جدید Node.js با پشتیبانی از Perfetto و بهبود ابزارهای تست",
     "url": "https://github.com/nodejs/node/releases/tag/v26.7.0"
+  },
+  "848ae32963dcd770": {
+    "select_reason": "Node.js 26 LTS release is broadly relevant",
+    "source": "releases:nodejs/node",
+    "tags": [
+      "languages_runtimes",
+      "open_source_releases"
+    ],
+    "taxonomy_guess": "languages_runtimes",
+    "title": "2026-12-17, Version 26.15.1 'Lithium' (LTS), @RafaelGSS",
+    "title_fa": "انتشار نسخه 26.15.1 (LTS) برای Node.js",
+    "url": "https://github.com/nodejs/node/releases/tag/v26.15.1"
   },
   "850c38d2b93e9bdc": {
     "select_reason": "major Spring Boot release with notable new features",
@@ -2412,6 +2436,17 @@
     "title": "Reproducing, disclosing, and fixing the libheif vulnerability with Hacktron and the maintainers",
     "title_fa": "رفع یک آسیب‌پذیری امنیتی مهم در Next.js و libheif",
     "url": "https://vercel.com/blog/reproducing-disclosing-and-fixing-the-libheif-vulnerability-with-hacktron-and-the-maintainers"
+  },
+  "fbc8af1c5db7f912": {
+    "select_reason": "Deno 2.9.10 adds notable runtime features",
+    "source": "releases:denoland/deno",
+    "tags": [
+      "languages_runtimes"
+    ],
+    "taxonomy_guess": "languages_runtimes",
+    "title": "v2.9.10",
+    "title_fa": "Deno 2.9.10 منتشر شد",
+    "url": "https://github.com/denoland/deno/releases/tag/v2.9.10"
   },
   "fc1d63f452ce732d": {
     "select_reason": "Deno 2.9.6 adds new content type support, notable for web devs",
