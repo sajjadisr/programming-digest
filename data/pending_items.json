@@ -35,6 +35,18 @@
     "title_fa": "پشتیبانی Vercel از دارایی‌های بیشتر در دیپلوی آنی سایت‌های استاتیک",
     "url": "https://vercel.com/changelog/single-second-static-deployments-now-support-more-assets"
   },
+  "01cf51a8012da2f8": {
+    "select_reason": "Per-pod PID limits in Kubernetes v1.38 introduce notable resource control capabilities for container orchestrators globally.",
+    "source": "kubernetes_blog",
+    "tags": [
+      "infra_cloud",
+      "open_source_releases"
+    ],
+    "taxonomy_guess": "languages_runtimes",
+    "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+    "title_fa": "محدودسازی اختصاصی تعداد پروسه‌ها در سطح هر پاد به کوبرنتیز ۱.۳۸ اضافه شد",
+    "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/"
+  },
   "01f05b5c69055d9e": {
     "select_reason": "Detailed technical breakdown of Kubernetes v1.38 Workload-Aware Scheduling reaching Beta for distributed/AI workloads.",
     "source": "kubernetes_blog",
@@ -287,6 +299,18 @@
     "title": "How Zapier turns ideas into working software in hours with Vercel",
     "title_fa": "استفاده‌ی تیم‌های Zapier از Vercel و v0 برای ساخت ابزارهای داخلی",
     "url": "https://vercel.com/blog/how-zapier-turns-ideas-into-working-software-in-hours-with-vercel"
+  },
+  "17a66de05088b5f7": {
+    "select_reason": "Fetching seccomp profiles directly from OCI registries is a significant security feature advancement in Kubernetes.",
+    "source": "kubernetes_blog",
+    "tags": [
+      "infra_cloud",
+      "security"
+    ],
+    "taxonomy_guess": "languages_runtimes",
+    "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
+    "title_fa": "دریافت پروفایل‌های امنیت Seccomp از OCI Registry در کوبرنتیز ۱.۳۸",
+    "url": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/"
   },
   "1b4254c65d9be0ff": {
     "select_reason": "Chat SDK streaming UI adds valuable dev capability",

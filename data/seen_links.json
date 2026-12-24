@@ -199,6 +199,8 @@
   "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
   "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
   "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
+  "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
+  "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
   "https://v8.dev/blog/sandbox",
   "https://vercel.com/blog/a-sandbox-without-a-network-boundary-is-only-half-a-sandbox",
   "https://vercel.com/blog/agent-evals",
