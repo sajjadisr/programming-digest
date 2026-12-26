@@ -231,6 +231,18 @@
     "title_fa": "بررسی امنیت کدها با هوش مصنوعی؛ هشدار ورسل درباره نسل جدید مدل‌ها",
     "url": "https://vercel.com/blog/everything-hackable-will-get-hacked"
   },
+  "12dfd332f427e38f": {
+    "select_reason": "TLS default key change has broad security relevance",
+    "source": "vercel_blog",
+    "tags": [
+      "infra_cloud",
+      "security"
+    ],
+    "taxonomy_guess": "languages_runtimes",
+    "title": "ECDSA P-384 is now the default for TLS certificates on Vercel",
+    "title_fa": "تغییر الگوریتم پیش‌فرض گواهی‌های امنیت شبکه در Vercel",
+    "url": "https://vercel.com/changelog/ecdsa-p-384-is-now-the-default-for-tls-certificates-on-vercel"
+  },
   "1411959d9265bc3d": {
     "select_reason": "Major CI announcement relevant to many developers",
     "source": "vercel_blog",
@@ -967,6 +979,18 @@
     "title": "Backends on Vercel: Python, containers, and Daemons",
     "title_fa": "پشتیبانی Python، کانتینر و Daemonها در Vercel",
     "url": "https://vercel.com/blog/backends-on-vercel-python-containers-and-daemons"
+  },
+  "6113063979c40285": {
+    "select_reason": "Nitro v3 stable release has broad relevance for serverless frameworks",
+    "source": "vercel_blog",
+    "tags": [
+      "dev_tooling_build_systems",
+      "infra_cloud"
+    ],
+    "taxonomy_guess": "languages_runtimes",
+    "title": "Nitro v3 on Vercel",
+    "title_fa": "انتشار نسخه پایدار Nitro 3 و پشتیبانی کامل در Vercel",
+    "url": "https://vercel.com/blog/nitro-v3-on-vercel"
   },
   "6285a0d4d76d1157": {
     "select_reason": "general availability of Python on Vercel, relevant to many developers",
