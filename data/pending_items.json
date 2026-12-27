@@ -2415,6 +2415,18 @@
     "title_fa": "حمایت مالی ۳۰۰ هزار دلاری کلودفلر از اکوسیستم Vite",
     "url": "https://blog.cloudflare.com/launching-vite-ecosystem-fund/"
   },
+  "f2c501c717a99656": {
+    "select_reason": "Minor release for Svelte 5 introducing notable deprecations and core framework updates.",
+    "source": "releases:sveltejs/svelte",
+    "tags": [
+      "frontend_frameworks",
+      "open_source_releases"
+    ],
+    "taxonomy_guess": "frontend_frameworks",
+    "title": "svelte@5.62.0",
+    "title_fa": "انتشار نسخه ۵.۶۲ Svelte و آغاز مسیر حذف قابلیت‌های قدیمی",
+    "url": "https://github.com/sveltejs/svelte/releases/tag/svelte%405.62.0"
+  },
   "f4b372c09c603dbf": {
     "select_reason": "Rustup 1.29.2 release, useful tool update",
     "source": "rust_blog",
