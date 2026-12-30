@@ -1498,6 +1498,18 @@
     "title_fa": "پشتیبانی از Grok Build در لایه Harness کتابخانه AI SDK",
     "url": "https://vercel.com/changelog/grok-build-harness-adapter"
   },
+  "8f95ec3f833552e8": {
+    "select_reason": "Deep technical post on optimizing Kubernetes API server write throughput by cutting allocations, relevant to infrastructure and backend engineers.",
+    "source": "kubernetes_blog",
+    "tags": [
+      "infra_cloud",
+      "open_source_releases"
+    ],
+    "taxonomy_guess": "languages_runtimes",
+    "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+    "title_fa": "کاهش مصرف حافظه و جهش سرعت نوشتن در کوبرنتیز ۱.۳۸",
+    "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/"
+  },
   "9122a5763f76dcec": {
     "select_reason": "Workflow SDK websockets improvement useful for devs",
     "source": "vercel_blog",
