@@ -1442,6 +1442,18 @@
     "title_fa": "انتشار آپدیت‌های امنیتی جدید برای Django",
     "url": "https://www.djangoproject.com/weblog/2026/dec/02/security-releases/"
   },
+  "8a55a550e4cc3be1": {
+    "select_reason": "Official Kubernetes blog post detailing broad infra capabilities for node drain progress monitoring.",
+    "source": "kubernetes_blog",
+    "tags": [
+      "infra_cloud",
+      "dev_tooling_build_systems"
+    ],
+    "taxonomy_guess": "languages_runtimes",
+    "title": "Kubernetes v1.38: Reporting Node Drain Progress",
+    "title_fa": "گزارش وضعیت تخلیه‌ی نود در کوبرنتیز ۱.۳۸",
+    "url": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/"
+  },
   "8a7cf4293a318830": {
     "select_reason": "Major framework release for React 19.3.0 with new APIs and features.",
     "source": "releases:facebook/react",
